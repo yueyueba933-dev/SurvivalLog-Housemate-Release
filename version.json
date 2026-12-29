@@ -1,28 +1,30 @@
 {
-  "toolVersion": "1.5.0",
+  "toolVersion": "1.5.1",
   "housemateVersion": "7.6.25",
   "gameVersion": "1.3.25706",
   "author": "八月",
   "group": "485144424",
   "license": "免费分享，禁止倒卖商用",
   "announcement": "",
-  "releaseUrl": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/tag/v1.5.0",
-  "updatedAt": "2026-12-29",
+  "releaseUrl": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/tag/v1.5.1",
+  "updatedAt": "2026-12-30",
   "packages": {
     "full": {
-      "file": "生存日志_同住者与角色挂载工具_完整包_v1.5.0.zip",
-      "sha256": "BE1C1BF1CFD2EAFCED5F5898189F24212E14B8E84F30C29F928CD570A14C000D",
-      "bytes": 124169606
+      "file": "生存日志_同住者与角色挂载工具_完整包_v1.5.1.zip",
+      "sha256": "5D768FFEBEE22BD6196BA461E6E983010BAC1780B148E9DC27D0C330DBA14A1F",
+      "bytes": 124173658
     },
     "patch": {
-      "file": "生存日志_同住者与角色挂载工具_轻量更新包_v1.5.0.zip",
-      "sha256": "927D7EB2B6EC5DA683CDB84D4514FD73F02EAAFFACC6409DAF4C8B84BA2F6427",
-      "bytes": 3822906
+      "file": "生存日志_同住者与角色挂载工具_轻量更新包_v1.5.1.zip",
+      "sha256": "20D9183A2A4251738C4FF390E54787CCA3A4F7D6D6F37CBC0684E666F6CBF2AF",
+      "bytes": 3830011
     }
   },
   "changelog": [
-    "同住者 v7.6.25：适配《生存日志》1.3.25706，新增自动识别模型库路径，解压即联动。",
-    "角色资源管理器 v1.5.0：支持 Blender 4.x 与 5.x，新增在线版本提示、首开免费声明与防篡改保护。",
-    "完整包内置离线 BepInEx 框架与 4 位开箱即用示例角色（星芒猫耳、蓝鲸女仆、霜翼白龙、橙花长裙）。"
+    "修复一键安装、更新、卸载双击无效。",
+    "修复手机「同住」页停在读取中、开局同住者名单不弹出、住户短信联系人缺失。",
+    "主角使用自带的 4 位角色时直接复用成品，不再重新转换。工具更新后也不用重新转换旧模型。",
+    "首次启动的等待时间放宽到 5 分钟，避免误报启动失败。",
+    "卸载时保留其他 BepInEx 模组，并备份自备的模型。"
   ]
 }
