@@ -1,33 +1,33 @@
 {
-  "toolVersion": "1.5.3",
-  "housemateVersion": "7.6.25",
+  "toolVersion": "1.5.4",
+  "housemateVersion": "7.6.26",
   "gameVersion": "1.3.25706",
   "author": "八月",
   "group": "485144424",
   "license": "免费分享，禁止倒卖商用",
   "announcement": "",
-  "releaseUrl": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/tag/v1.5.3",
+  "releaseUrl": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/tag/v1.5.4",
   "updatedAt": "2026-12-30",
   "packages": {
     "full": {
-      "file": "生存日志_同住者与角色挂载工具_完整包_v1.5.3.zip",
-      "asset": "SurvivalLog_Housemate_Full_v1.5.3.zip",
-      "url": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/download/v1.5.3/SurvivalLog_Housemate_Full_v1.5.3.zip",
-      "sha256": "3D4E6B4581893BDC865BF2012D481ECA022925ADA3D72A04F1FA5CC059EBA089",
-      "bytes": 124190309
+      "file": "生存日志_同住者与角色挂载工具_完整包_v1.5.4.zip",
+      "asset": "SurvivalLog_Housemate_Full_v1.5.4.zip",
+      "url": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/download/v1.5.4/SurvivalLog_Housemate_Full_v1.5.4.zip",
+      "sha256": "36B1E587789FB283D2D97CF837CCEEA4B590F45E2D07F67253E3AC530A85FE8E",
+      "bytes": 124190473
     },
     "patch": {
-      "file": "生存日志_同住者与角色挂载工具_轻量更新包_v1.5.3.zip",
-      "asset": "SurvivalLog_Housemate_Patch_v1.5.3.zip",
-      "url": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/download/v1.5.3/SurvivalLog_Housemate_Patch_v1.5.3.zip",
-      "sha256": "7F15CAC8DC1B76EEDB1814517956D1734C093BD1714BA1E54810A2AF7818443B",
-      "bytes": 3846976
+      "file": "生存日志_同住者与角色挂载工具_轻量更新包_v1.5.4.zip",
+      "asset": "SurvivalLog_Housemate_Patch_v1.5.4.zip",
+      "url": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/download/v1.5.4/SurvivalLog_Housemate_Patch_v1.5.4.zip",
+      "sha256": "A29B62EFDF4DAE2F2478813138E51B425A10484F9D7F2E1B1EEF6DEEC3CAF75E",
+      "bytes": 3847140
     }
   },
   "changelog": [
-    "在线更新更安全：更新信息带作者数字签名，经国内加速线路下载时，被改过的内容会被直接拒绝。",
-    "更新更稳：更新前先检查文件是否被占用，中途失败会自动恢复旧版，不会只更新一半。",
-    "没解压就双击 bat 时，会提示先完整解压。",
-    "包含 v1.5.2 的一键在线更新。兼容官方创意工坊模组，不保证兼容其他第三方 BepInEx 模组。"
+    "同住者饭量减半：饱腹醒着每小时降 1.6 点（原 3.4），睡觉降 0.8 点（原 1.5），一人一天约 32 点，前期多人同住更省粮。",
+    "饱腹上限成长同步调整：当天吃进 22 点就能长满（原 45 点），即食食品和食材仍只算一半，成长速度和以前基本一样。",
+    "发电消耗和 80% 开饭线不变。旧存档可直接用，更新后立即按新数值计算。",
+    "包含 v1.5.3 的签名在线更新。兼容官方创意工坊模组，不保证兼容其他第三方 BepInEx 模组。"
   ]
 }
