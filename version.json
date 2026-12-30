@@ -1,30 +1,33 @@
 {
-  "toolVersion": "1.5.1",
+  "toolVersion": "1.5.2",
   "housemateVersion": "7.6.25",
   "gameVersion": "1.3.25706",
   "author": "八月",
   "group": "485144424",
   "license": "免费分享，禁止倒卖商用",
   "announcement": "",
-  "releaseUrl": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/tag/v1.5.1",
+  "releaseUrl": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/tag/v1.5.2",
   "updatedAt": "2026-12-30",
   "packages": {
     "full": {
-      "file": "生存日志_同住者与角色挂载工具_完整包_v1.5.1.zip",
-      "sha256": "8445239958AB1919297C792E937E3B5DD46B5A55C9D805D44C9390062F347899",
-      "bytes": 124174736
+      "file": "生存日志_同住者与角色挂载工具_完整包_v1.5.2.zip",
+      "asset": "SurvivalLog_Housemate_Full_v1.5.2.zip",
+      "url": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/download/v1.5.2/SurvivalLog_Housemate_Full_v1.5.2.zip",
+      "sha256": "80F53329999C4E126A91081C44860F7DD2B89B05BF9A9382B9D2F9B01C6B9B51",
+      "bytes": 124184834
     },
     "patch": {
-      "file": "生存日志_同住者与角色挂载工具_轻量更新包_v1.5.1.zip",
-      "sha256": "50B9FB20E5CB5CE5C4B2471E0A2D48802195EBE0EA00C58C43CA5330C595EFE2",
-      "bytes": 3831089
+      "file": "生存日志_同住者与角色挂载工具_轻量更新包_v1.5.2.zip",
+      "asset": "SurvivalLog_Housemate_Patch_v1.5.2.zip",
+      "url": "https://github.com/yueyueba933-dev/SurvivalLog-Housemate-Release/releases/download/v1.5.2/SurvivalLog_Housemate_Patch_v1.5.2.zip",
+      "sha256": "BBF087F4CD0B04F5ADBD90283C87D34D879863E0D4D710D03354294DB2725797",
+      "bytes": 3841131
     }
   },
   "changelog": [
-    "修复一键安装、更新、卸载双击无效。",
-    "修复手机「同住」页停在读取中、开局同住者名单不弹出、住户短信联系人缺失。",
-    "主角使用自带的 4 位角色时直接复用成品，不再重新转换。工具更新后也不用重新转换旧模型。",
-    "首次启动的等待时间放宽到 5 分钟，避免误报启动失败。",
-    "卸载时保留其他 BepInEx 模组，并备份自备的模型。"
+    "新增一键自动更新：在「管理模型.exe」顶部提示栏或右上角直接点一键更新，也可双击工具目录下的「一键在线更新.bat」全自动升级。",
+    "支持国内加速镜像自动兜底与强制 SHA256 安全校验，无需手动找页面和解压，保留全部存档、住户与模型。",
+    "补充兼容与免责说明：兼容官方创意工坊模组，不保证兼容其他第三方 BepInEx 模组。",
+    "包含 v1.5.1 全部修复（bat 双击、手机同住页与开局名单、自带 4 角色复用成品、首启 5 分钟等待、安全卸载）。"
   ]
 }
