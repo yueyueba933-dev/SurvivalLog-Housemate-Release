@@ -11,13 +11,13 @@
   "packages": {
     "full": {
       "file": "生存日志_同住者与角色挂载工具_完整包_v1.5.1.zip",
-      "sha256": "5D768FFEBEE22BD6196BA461E6E983010BAC1780B148E9DC27D0C330DBA14A1F",
-      "bytes": 124173658
+      "sha256": "8445239958AB1919297C792E937E3B5DD46B5A55C9D805D44C9390062F347899",
+      "bytes": 124174736
     },
     "patch": {
       "file": "生存日志_同住者与角色挂载工具_轻量更新包_v1.5.1.zip",
-      "sha256": "20D9183A2A4251738C4FF390E54787CCA3A4F7D6D6F37CBC0684E666F6CBF2AF",
-      "bytes": 3830011
+      "sha256": "50B9FB20E5CB5CE5C4B2471E0A2D48802195EBE0EA00C58C43CA5330C595EFE2",
+      "bytes": 3831089
     }
   },
   "changelog": [
